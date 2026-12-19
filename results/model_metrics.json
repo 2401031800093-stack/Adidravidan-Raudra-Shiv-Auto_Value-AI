@@ -1,0 +1,41 @@
+{
+  "best_model": "Random Forest",
+  "results": {
+    "Ridge Regression": {
+      "r2": 0.7022,
+      "mae": 140488.27,
+      "rmse": 264251.07,
+      "cv_r2": 0.6798
+    },
+    "Random Forest": {
+      "r2": 0.8729,
+      "mae": 85616.44,
+      "rmse": 172639.54,
+      "cv_r2": 0.8203
+    }
+  },
+  "feature_importance": {
+    "max_power": 0.6455085122748916,
+    "year": 0.2200146448418161,
+    "km_driven": 0.03292844720305594,
+    "engine": 0.026994442617102068,
+    "mileage": 0.01745295496324226,
+    "seats": 0.008919286238152309,
+    "brand_Toyota": 0.0052746241269881035,
+    "brand_Tata": 0.004174740317512449,
+    "variant_A6 35 TFSI Matrix": 0.003712044736759343,
+    "fuel_Diesel": 0.0024868238351001847,
+    "transmission_Manual": 0.0024181027245281984,
+    "transmission_Automatic": 0.0024071836345915957,
+    "variant_GL-Class 220d 4MATIC Sport": 0.002331958188245293,
+    "brand_Mercedes-Benz": 0.0022338561665912696,
+    "fuel_Petrol": 0.0021313731640548303,
+    "owner_Test Drive Car": 0.0016712872950078704,
+    "owner_First Owner": 0.001427382077204671,
+    "brand_Skoda": 0.0008084714066184447,
+    "seller_type_Dealer": 0.0007620157148489634,
+    "owner_Second Owner": 0.0007478739252682219
+  },
+  "sklearn_version": "1.5.1",
+  "train_note": "Grouped split by vehicle name; GroupKFold CV"
+}
