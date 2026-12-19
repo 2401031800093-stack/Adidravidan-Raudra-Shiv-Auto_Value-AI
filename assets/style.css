@@ -1,0 +1,64 @@
+/* AutoValue AI – Global Styles */
+
+/* KPI Cards */
+.kpi-card {
+    background: #1E293B;
+    border: 1px solid #2563EB33;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+.kpi-card:hover {
+    border-color: #2563EB;
+}
+.kpi-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #38BDF8;
+}
+.kpi-label {
+    font-size: 0.85rem;
+    color: #94A3B8;
+    margin-top: 4px;
+}
+
+/* Result card */
+.result-card {
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    border: 2px solid #2563EB;
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+}
+.result-price {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #22C55E;
+}
+.result-lakhs {
+    font-size: 1.1rem;
+    color: #38BDF8;
+    margin-top: 4px;
+}
+
+/* Section headers */
+.section-header {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    border-left: 4px solid #2563EB;
+    padding-left: 12px;
+    margin-bottom: 16px;
+}
+
+/* Info badge */
+.badge {
+    display: inline-block;
+    background: #2563EB22;
+    border: 1px solid #2563EB;
+    color: #38BDF8;
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: 0.8rem;
+}
